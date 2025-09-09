@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="owner_email" label="Owner Email" language="en" table="x_1567457_trackmya_assets_track_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>owner_email</element>
+            <help/>
+            <hint/>
+            <label>Owner Email</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <plural>Owner Emails</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:23:50</sys_created_on>
+            <sys_id>1a1f16b683fb6210715ba230ceaad392</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Owner Email</sys_name>
+            <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+            <sys_update_name>sys_documentation_x_1567457_trackmya_assets_track_table_owner_email_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:23:50</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

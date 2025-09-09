@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="service_vendor_string" table="x_1567457_trackmya_assets_track_table" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>service_vendor_string</element>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:34:09</sys_created_on>
+            <sys_id>9171e63a83fb6210715ba230ceaad342</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>service_vendor_string</sys_name>
+            <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+            <sys_update_name>sys_choice_x_1567457_trackmya_assets_track_table_service_vendor_string</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:34:09</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_vendor_string</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Dell Support</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:34:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1d71e63a83fb6210715ba230ceaad341</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:34:09</sys_updated_on>
+            <value>Dell Support</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_vendor_string</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>HP Care</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:34:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5571e63a83fb6210715ba230ceaad343</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:34:09</sys_updated_on>
+            <value>HP Care</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_vendor_string</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Lenovo Services</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:34:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d171e63a83fb6210715ba230ceaad344</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:34:09</sys_updated_on>
+            <value>Lenovo Services</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_vendor_string</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Apple Support</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:34:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5171e63a83fb6210715ba230ceaad345</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:34:09</sys_updated_on>
+            <value>Apple Support</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>service_vendor_string</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Local IT vendor</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:34:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dd71e63a83fb6210715ba230ceaad345</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:34:09</sys_updated_on>
+            <value>Local IT vendor</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

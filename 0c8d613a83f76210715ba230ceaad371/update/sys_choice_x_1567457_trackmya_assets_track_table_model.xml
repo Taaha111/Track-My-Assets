@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="model" table="x_1567457_trackmya_assets_track_table" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>model</element>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:09:58</sys_created_on>
+            <sys_id>4feb1ab283fb6210715ba230ceaad390</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>model</sys_name>
+            <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+            <sys_update_name>sys_choice_x_1567457_trackmya_assets_track_table_model</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:09:58</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Laptop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Dell Inspiron</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:09:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c7eb1ab283fb6210715ba230ceaad390</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:09:58</sys_updated_on>
+            <value>Dell Inspiron</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Desktop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Dell Latitude</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:11:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b53c16b283fb6210715ba230ceaad34b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:11:15</sys_updated_on>
+            <value>Dell Latitude</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Printer</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Epson</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:14:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e7dc9ab283fb6210715ba230ceaad3b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:14:06</sys_updated_on>
+            <value>Epson</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Monitor</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Samsung</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:15:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>861d16b283fb6210715ba230ceaad352</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:15:06</sys_updated_on>
+            <value>Samsung</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Printer</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Canon</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:14:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>67dc9ab283fb6210715ba230ceaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:14:06</sys_updated_on>
+            <value>Canon</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Monitor</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Dell</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:15:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>061d16b283fb6210715ba230ceaad353</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:15:06</sys_updated_on>
+            <value>Dell</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Desktop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>HP</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:11:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>353c16b283fb6210715ba230ceaad34c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:11:15</sys_updated_on>
+            <value>HP</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Laptop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>HP Pavilion</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:09:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>03eb1ab283fb6210715ba230ceaad392</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:09:58</sys_updated_on>
+            <value>HP Pavilion</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Monitor</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>HP Elite</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:15:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>821d16b283fb6210715ba230ceaad354</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:15:06</sys_updated_on>
+            <value>HP Elite</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Printer</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>HP LaserJet</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:14:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e3dc9ab283fb6210715ba230ceaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:14:06</sys_updated_on>
+            <value>HP LaserJet</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Desktop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Lenovo ThinkCentre</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:11:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b13c16b283fb6210715ba230ceaad34d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:11:15</sys_updated_on>
+            <value>Lenovo ThinkCentre</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Laptop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Lenovo ThinkPad</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:09:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8feb1ab283fb6210715ba230ceaad392</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:09:58</sys_updated_on>
+            <value>Lenovo ThinkPad</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Desktop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Acer Aspire</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:11:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>313c16b283fb6210715ba230ceaad34e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:11:15</sys_updated_on>
+            <value>Acer Aspire</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value>Laptop</dependent_value>
+            <element>model</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Apple MacBook Pro</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:09:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0feb1ab283fb6210715ba230ceaad393</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:09:58</sys_updated_on>
+            <value>Apple MacBook Pro</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

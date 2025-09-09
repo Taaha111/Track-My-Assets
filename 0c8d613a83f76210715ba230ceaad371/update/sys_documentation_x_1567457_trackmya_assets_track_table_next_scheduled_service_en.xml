@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="next_scheduled_service" label="Next Scheduled Service" language="en" table="x_1567457_trackmya_assets_track_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>next_scheduled_service</element>
+            <help/>
+            <hint/>
+            <label>Next Scheduled Service</label>
+            <language>en</language>
+            <name>x_1567457_trackmya_assets_track_table</name>
+            <plural>Next Scheduled Services</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 07:29:07</sys_created_on>
+            <sys_id>e340eaf683fb6210715ba230ceaad3a0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Next Scheduled Service</sys_name>
+            <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+            <sys_update_name>sys_documentation_x_1567457_trackmya_assets_track_table_next_scheduled_service_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 07:29:07</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
