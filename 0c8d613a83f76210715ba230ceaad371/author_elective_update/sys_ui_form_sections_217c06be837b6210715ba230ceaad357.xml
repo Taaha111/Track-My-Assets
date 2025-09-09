@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections action="DELETE" form_id="217c06be837b6210715ba230ceaad357" sys_domain="global" table="x_1567457_trackmya_asset_table" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:02:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2d7c06be837b6210715ba230ceaad35a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1567457_trackmya_asset_table" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">217c06be837b6210715ba230ceaad357</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">579bce3e837b6210715ba230ceaad3de</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:02:25</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:02:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>297c06be837b6210715ba230ceaad35b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1567457_trackmya_asset_table" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">217c06be837b6210715ba230ceaad357</sys_ui_form>
+            <sys_ui_section caption="Ownership Details" display_value="Ownership Details" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">e57c06be837b6210715ba230ceaad355</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:02:25</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:02:26</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2d7c06be837b6210715ba230ceaad390</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1567457_trackmya_asset_table" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">217c06be837b6210715ba230ceaad357</sys_ui_form>
+            <sys_ui_section caption="Maintenance Info" display_value="Maintenance Info" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">a17c06be837b6210715ba230ceaad356</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:02:26</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1567457_trackmya_asset_table</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:02:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>217c06be837b6210715ba230ceaad357</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1567457_trackmya_asset_table</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+            <sys_update_name>sys_ui_form_sections_217c06be837b6210715ba230ceaad357</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:02:25</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</application>
+        <file_path/>
+        <instance_id>58c1572e1bc186987d9d2f8dee4bcbf7</instance_id>
+        <instance_name>dev249481</instance_name>
+        <name>sys_ui_form_sections_217c06be837b6210715ba230ceaad357</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_form_sections form_id="217c06be837b6210715ba230ceaad357" sys_domain="global" table="x_1567457_trackmya_asset_table" version="3"><sys_ui_form_section action="INSERT_OR_UPDATE"><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:02:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2d7c06be837b6210715ba230ceaad35a</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_1567457_trackmya_asset_table" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">217c06be837b6210715ba230ceaad357</sys_ui_form><sys_ui_section caption="NULL" display_value="" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">579bce3e837b6210715ba230ceaad3de</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:02:25</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:02:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>297c06be837b6210715ba230ceaad35b</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_1567457_trackmya_asset_table" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">217c06be837b6210715ba230ceaad357</sys_ui_form><sys_ui_section caption="Ownership Details" display_value="Ownership Details" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">e57c06be837b6210715ba230ceaad355</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:02:25</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:02:26</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2d7c06be837b6210715ba230ceaad390</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_1567457_trackmya_asset_table" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">217c06be837b6210715ba230ceaad357</sys_ui_form><sys_ui_section caption="Maintenance Info" display_value="Maintenance Info" name="x_1567457_trackmya_asset_table" sys_domain="global" view="Default view">a17c06be837b6210715ba230ceaad356</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:02:26</sys_updated_on></sys_ui_form_section><sys_ui_form action="INSERT_OR_UPDATE"><name>x_1567457_trackmya_asset_table</name><roles/><sys_class_name>sys_ui_form</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:02:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>217c06be837b6210715ba230ceaad357</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1567457_trackmya_asset_table</sys_name><sys_overrides/><sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package><sys_policy/><sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope><sys_update_name>sys_ui_form_sections_217c06be837b6210715ba230ceaad357</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:02:25</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_form></sys_ui_form_sections></record_update>]]></payload>
+        <payload_hash>1481929840</payload_hash>
+        <record_name>Asset Table</record_name>
+        <reverted_from/>
+        <source>c48d613a83f76210715ba230ceaad375</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 06:02:26</sys_created_on>
+        <sys_id>e97c06be837b6210715ba230ceaad392</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1992d1181a30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 06:02:26</sys_updated_on>
+        <type>Form Sections</type>
+        <update_guid>a17c06be527b62106ece522d8d492092</update_guid>
+        <update_guid_history>a17c06be527b62106ece522d8d492092:1481929840,a97c06be347b62100f310add34e3788e:1812185774,657c06be937b621037e219ade3cf1059:1860942823</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 10:43:02</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_form">sys_ui_form</sys_db_object>
+        <sys_id>89ca82587f8b4bb08e5cf98742d77184</sys_id>
+        <sys_metadata>217c06be837b6210715ba230ceaad357</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1567457_trackmya_asset_table</sys_name>
+        <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+        <sys_parent display_value="">66023d7e83b76210715ba230ceaad385</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+        <sys_scope_delete display_value="">085c93cae7fe4825812f23df8cce4c79</sys_scope_delete>
+        <sys_update_name>sys_ui_form_sections_217c06be837b6210715ba230ceaad357</sys_update_name>
+        <sys_update_version display_value="sys_ui_form_sections_217c06be837b6210715ba230ceaad357">e97c06be837b6210715ba230ceaad392</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 10:43:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="73839a7283bb6210715ba230ceaad33c" label="Assets Track Table" max_length="40" name="x_1567457_trackmya_assets_track_table" type="collection">
+        <element choice="1" label="Condition" max_length="40" name="condition" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Good" sequence="1" value="Good"/>
+                <element inactive_on_update="false" label="Retired" sequence="3" value="Retired"/>
+                <element inactive_on_update="false" label="Needs Repair" sequence="2" value="Needs Repair"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="New"/>
+            </choice>
+        </element>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Asset Tag" mandatory="true" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Reason" max_length="100" name="reason" type="string"/>
+        <element label="Manufacturer" max_length="40" name="manufacturer" type="string"/>
+        <element label="Serial Number" max_length="40" name="serial_number" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Assigned" sequence="0" value="Assigned"/>
+                <element inactive_on_update="false" label="In Stock" sequence="2"/>
+                <element inactive_on_update="false" label="Retired" sequence="2" value="Retired"/>
+                <element inactive_on_update="false" label="In Stock" sequence="1"/>
+                <element inactive="true" inactive_on_update="true" label="In stock" sequence="0" value="In stock"/>
+                <element inactive_on_update="false" label="Assigned" sequence="2"/>
+            </choice>
+        </element>
+        <element label="Cost/ Price" max_length="20" name="cost_price" type="currency"/>
+        <element label="Location" max_length="40" name="location" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Service Vendor" max_length="40" name="service_vendor_string" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Dell Support" sequence="0" value="Dell Support"/>
+                <element inactive_on_update="false" label="Apple Support" sequence="3" value="Apple Support"/>
+                <element inactive_on_update="false" label="HP Care" sequence="1" value="HP Care"/>
+                <element inactive_on_update="false" label="Lenovo Services" sequence="2" value="Lenovo Services"/>
+                <element inactive_on_update="false" label="Local IT vendor" sequence="4" value="Local IT vendor"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Expiry Date" max_length="40" name="expiry_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Next Scheduled Service" max_length="40" name="next_scheduled_service" type="glide_date"/>
+        <element choice="1" dependent="asset_type" dependent_on_field="asset_type" label="Model" max_length="40" name="model" type="choice" use_dependent_field="true">
+            <choice>
+                <element dependent_value="Laptop" inactive_on_update="false" label="HP Pavilion" sequence="1" value="HP Pavilion"/>
+                <element dependent_value="Monitor" inactive_on_update="false" label="Dell" sequence="1" value="Dell"/>
+                <element dependent_value="Laptop" inactive_on_update="false" label="Apple MacBook Pro" sequence="3" value="Apple MacBook Pro"/>
+                <element dependent_value="Desktop" inactive_on_update="false" label="Acer Aspire" sequence="3" value="Acer Aspire"/>
+                <element dependent_value="Desktop" inactive_on_update="false" label="HP" sequence="1" value="HP"/>
+                <element dependent_value="Printer" inactive_on_update="false" label="Canon" sequence="1" value="Canon"/>
+                <element dependent_value="Monitor" inactive_on_update="false" label="HP Elite" sequence="2" value="HP Elite"/>
+                <element dependent_value="Monitor" inactive_on_update="false" label="Samsung" sequence="0" value="Samsung"/>
+                <element dependent_value="Laptop" inactive_on_update="false" label="Lenovo ThinkPad" sequence="2" value="Lenovo ThinkPad"/>
+                <element dependent_value="Desktop" inactive_on_update="false" label="Lenovo ThinkCentre" sequence="2" value="Lenovo ThinkCentre"/>
+                <element dependent_value="Desktop" inactive_on_update="false" label="Dell Latitude" sequence="0" value="Dell Latitude"/>
+                <element dependent_value="Laptop" inactive_on_update="false" label="Dell Inspiron" sequence="0" value="Dell Inspiron"/>
+                <element dependent_value="Printer" inactive_on_update="false" label="HP LaserJet" sequence="2" value="HP LaserJet"/>
+                <element dependent_value="Printer" inactive_on_update="false" label="Epson" sequence="0" value="Epson"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Owner Email" max_length="40" name="owner_email" type="string"/>
+        <element attributes="encode_utf8=false" label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Last Service Date" max_length="40" name="last_service_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Purchase Date" max_length="40" name="purchase_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Asset Type" mandatory="true" max_length="40" name="asset_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="Laptop"/>
+                <element inactive_on_update="false" label="Monitor" sequence="3" value="Monitor"/>
+                <element inactive_on_update="false" label="Desktop" sequence="1" value="Desktop"/>
+                <element inactive_on_update="false" label="Printer" sequence="2" value="Printer"/>
+            </choice>
+        </element>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Assigned Group" max_length="32" name="assigned_group" reference="sys_user_group" type="reference"/>
+        <index name="index">
+            <element name="assigned_group"/>
+        </index>
+        <index name="index2">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index3">
+            <element name="department"/>
+        </index>
+    </element>
+</database>

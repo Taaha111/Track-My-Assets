@@ -47,7 +47,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-09-09 07:03:57</sys_created_on>
-        <sys_id>be8a5a3283fb6210715ba230ceaad323</sys_id>
         <sys_name>Asset Type</sys_name>
         <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
         <sys_policy/>

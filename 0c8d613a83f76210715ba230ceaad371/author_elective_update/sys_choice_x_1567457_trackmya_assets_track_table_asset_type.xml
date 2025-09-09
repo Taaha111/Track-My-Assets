@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2025-09-09 07:06:44</sys_created_on>
-            <sys_id>a32b9e3e83bb6210715ba230ceaad316</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>asset_type</sys_name>
             <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2025-09-09 07:06:44</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>2f2b9e3e83bb6210715ba230ceaad315</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-09-09 07:06:44</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2025-09-09 07:06:44</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>6f2b9e3e83bb6210715ba230ceaad316</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-09-09 07:06:44</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2025-09-09 07:06:44</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>eb2b9e3e83bb6210715ba230ceaad317</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-09-09 07:06:44</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2025-09-09 07:06:44</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>6b2b9e3e83bb6210715ba230ceaad318</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-09-09 07:06:44</sys_updated_on>

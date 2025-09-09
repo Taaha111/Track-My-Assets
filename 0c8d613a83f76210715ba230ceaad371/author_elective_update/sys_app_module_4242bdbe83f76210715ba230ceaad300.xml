@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Asset Management App Module">46427dbe83f76210715ba230ceaad3fc</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Asset Tables</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1567457_trackmya_asset_table</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1567457_trackmya.asset_table_user</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 04:08:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4242bdbe83f76210715ba230ceaad300</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Asset Tables</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+        <sys_update_name>sys_app_module_4242bdbe83f76210715ba230ceaad300</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 04:08:03</sys_updated_on>
+        <timeline_page/>
+        <title>Asset Tables</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</application>
+        <file_path/>
+        <instance_id>58c1572e1bc186987d9d2f8dee4bcbf7</instance_id>
+        <instance_name>dev249481</instance_name>
+        <name>sys_app_module_4242bdbe83f76210715ba230ceaad300</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Asset Management App Module">46427dbe83f76210715ba230ceaad3fc</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Asset Tables</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1567457_trackmya_asset_table</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_1567457_trackmya.asset_table_user</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 04:08:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4242bdbe83f76210715ba230ceaad300</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Asset Tables</sys_name><sys_overrides/><sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package><sys_policy/><sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope><sys_update_name>sys_app_module_4242bdbe83f76210715ba230ceaad300</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 04:08:03</sys_updated_on><timeline_page/><title>Asset Tables</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1030950134</payload_hash>
+        <record_name>Asset Tables</record_name>
+        <reverted_from/>
+        <source>c48d613a83f76210715ba230ceaad375</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 04:08:03</sys_created_on>
+        <sys_id>c242b1fe83f76210715ba230ceaad36f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1992ca8c9a10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 04:08:03</sys_updated_on>
+        <type>Module</type>
+        <update_guid>8642b1fee6f7621027f924f6eddfe86e</update_guid>
+        <update_guid_history>8642b1fee6f7621027f924f6eddfe86e:-1030950134</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Asset Tables">92ac4f3e83bf6210715ba230ceaad3cb</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 10:42:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>1eb0733c295d40c48d833a1687e7fa24</sys_id>
+        <sys_metadata>4242bdbe83f76210715ba230ceaad300</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Asset Tables</sys_name>
+        <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+        <sys_scope_delete display_value="">085c93cae7fe4825812f23df8cce4c79</sys_scope_delete>
+        <sys_update_name>sys_app_module_4242bdbe83f76210715ba230ceaad300</sys_update_name>
+        <sys_update_version display_value="sys_app_module_4242bdbe83f76210715ba230ceaad300">c242b1fe83f76210715ba230ceaad36f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 10:42:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

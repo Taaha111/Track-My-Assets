@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>100</order>
+        <role display_value="x_1567457_trackmya.asset manager" name="x_1567457_trackmya.asset manager">6a6e69ba83f76210715ba230ceaad35b</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 03:51:09</sys_created_on>
+        <sys_id>e66e69ba83f76210715ba230ceaad35e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>6a6e69ba83f76210715ba230ceaad35b</sys_name>
+        <sys_package display_value="TrackMyAssets" source="x_1567457_trackmya">0c8d613a83f76210715ba230ceaad371</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TrackMyAssets">0c8d613a83f76210715ba230ceaad371</sys_scope>
+        <sys_update_name>sys_embedded_help_role_e66e69ba83f76210715ba230ceaad35e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 03:51:09</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
